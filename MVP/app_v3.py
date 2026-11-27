@@ -5,9 +5,11 @@ Base 2018. Não interpreta HORARIO_INICIO/FIM como duração de atendimento.
 from pathlib import Path
 import sys
 
-PASTA_APP = Path(__file__).resolve().parent
-if str(PASTA_APP) not in sys.path:
-    sys.path.insert(0, str(PASTA_APP))
+# Garante que o módulo auxiliar seja localizado quando o app é iniciado
+# pelo Streamlit Community Cloud a partir de MVP/app_v3.py.
+APP_DIR = Path(__file__).resolve().parent
+if str(APP_DIR) not in sys.path:
+    sys.path.insert(0, str(APP_DIR))
 
 from cadastro_estabelecimentos import painel_cadastro
 from html import escape
@@ -21,7 +23,14 @@ import streamlit.components.v1 as components
 from ortools.constraint_solver import pywrapcp, routing_enums_pb2
 
 st.set_page_config(page_title="IPEM-SP | Rotas e Fiscalizações", page_icon="🗺️", layout="wide")
-BASE = Path(__file__).resolve().parent / "dados_ipem"
+
+# O repositório publicado mantém dados_ipem na raiz, enquanto o app fica em MVP/.
+# Também aceita a estrutura alternativa em que dados_ipem esteja dentro de MVP/.
+CANDIDATOS_BASE = [APP_DIR / "dados_ipem", APP_DIR.parent / "dados_ipem"]
+BASE = next(
+    (pasta for pasta in CANDIDATOS_BASE if (pasta / "rotas_historicas.csv").is_file()),
+    CANDIDATOS_BASE[0],
+)
 POLO = (-23.179828551507942, -45.88085325270693)
 COLS_COORD = ["RLD_ID", "COD_PROPR", "LATITUDE", "LONGITUDE", "STATUS_GEO", "FONTE_GEO"]
 
@@ -288,6 +297,14 @@ try:
 except (OSError, ValueError, KeyError) as exc:
     st.error(f"Falha ao carregar os dados: {exc}")
     st.stop()
+
+# Evidência visível da base efetivamente carregada (valores calculados do CSV).
+st.caption(
+    f"Base histórica carregada: {len(hist):,} registros | "
+    f"{hist['RLD_ID'].nunique():,} rotas | "
+    f"{hist['FISCAL'].nunique():,} fiscais | Fonte: {BASE.name}/rotas_historicas.csv"
+    .replace(",", ".")
+)
 
 # Dados complementares derivados dos registros brutos de 2018.
 # Cada aparelho é identificado pelo número INMETRO por rota e estabelecimento
