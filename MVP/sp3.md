@@ -111,7 +111,7 @@
 ## 📂 Anexos / Evidências
 
 **Arquivos existentes no pacote de entrega:**
-- [Aplicativo](https://painelinterativocargasperigosas-ja5qhze4wwvgtk6rlmn3ma.streamlit.app/) — aplicativo Streamlit.
+- [Aplicativo](https://otimizacaodasrotasipem-sp.streamlit.app/)
 - [Apresentação](https://youtu.be/nvhEW1JxlVs)
 <img width="1895" height="888" alt="image" src="https://github.com/user-attachments/assets/81e02db6-f150-44dc-96ac-cddab106462c" />
 
