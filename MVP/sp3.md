@@ -117,6 +117,6 @@
 - [`dados_ipem/resultados_piloto.csv`](../dados_ipem/resultados_piloto.csv) — resultados numéricos reproduzíveis.
 - [`dados_ipem/auditoria_geocodificacao_ipem_4862.csv`](../dados_ipem/auditoria_geocodificacao_ipem_4862.csv) — auditoria de endereços.
 - [`dados_ipem/cobertura_rotas_ipem_4862.csv`](../dados_ipem/cobertura_rotas_ipem_4862.csv) — cobertura e triagem das rotas.
-- [Apresentação](https://painelinterativocargasperigosas-ja5qhze4wwvgtk6rlmn3ma.streamlit.app/) — reprodução do resultado quantitativo.
+- [Apresentação]((https://youtu.be/nvhEW1JxlVs)) — reprodução do resultado quantitativo.
 
 **Evidências visuais pendentes de inclusão no GitHub:** capturas reais da Visão Geral, mapa histórico, rota otimizada, resultados do piloto e demonstração do cadastro. Vídeo do MVP: inserir link somente após publicação.
