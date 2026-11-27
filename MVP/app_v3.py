@@ -2,8 +2,14 @@
 Consulta 800 agrupamentos RLD_ID; planejamento limitado a visitas geolocalizadas.
 Base 2018. Não interpreta HORARIO_INICIO/FIM como duração de atendimento.
 """
-from cadastro_estabelecimentos import painel_cadastro
 from pathlib import Path
+import sys
+
+PASTA_APP = Path(__file__).resolve().parent
+if str(PASTA_APP) not in sys.path:
+    sys.path.insert(0, str(PASTA_APP))
+
+from cadastro_estabelecimentos import painel_cadastro
 from html import escape
 import io
 import numpy as np
