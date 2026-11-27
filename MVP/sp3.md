@@ -111,12 +111,12 @@
 ## 📂 Anexos / Evidências
 
 **Arquivos existentes no pacote de entrega:**
-- [`app_v3.py`](../app_v3.py) — aplicativo Streamlit.
+- [Aplicativo](https://painelinterativocargasperigosas-ja5qhze4wwvgtk6rlmn3ma.streamlit.app/) — aplicativo Streamlit.
 - [`RELATORIO_TECNICO_FINAL.md`](../RELATORIO_TECNICO_FINAL.md) — metodologia, resultados, limitações e respostas às questões do cliente.
 - [`README_ENTREGA.md`](../README_ENTREGA.md) — instruções de execução.
 - [`dados_ipem/resultados_piloto.csv`](../dados_ipem/resultados_piloto.csv) — resultados numéricos reproduzíveis.
 - [`dados_ipem/auditoria_geocodificacao_ipem_4862.csv`](../dados_ipem/auditoria_geocodificacao_ipem_4862.csv) — auditoria de endereços.
 - [`dados_ipem/cobertura_rotas_ipem_4862.csv`](../dados_ipem/cobertura_rotas_ipem_4862.csv) — cobertura e triagem das rotas.
-- [`scripts/recalcular_piloto.py`](../scripts/recalcular_piloto.py) — reprodução do resultado quantitativo.
+- [Apresentação](https://painelinterativocargasperigosas-ja5qhze4wwvgtk6rlmn3ma.streamlit.app/) — reprodução do resultado quantitativo.
 
 **Evidências visuais pendentes de inclusão no GitHub:** capturas reais da Visão Geral, mapa histórico, rota otimizada, resultados do piloto e demonstração do cadastro. Vídeo do MVP: inserir link somente após publicação.
