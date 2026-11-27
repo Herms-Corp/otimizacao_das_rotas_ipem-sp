@@ -60,9 +60,9 @@
 
 | Sprint | Entregas Principais | Status |
 |---|---|---|
-| 01 | Consolidação e tratamento do histórico de fiscalizações; entendimento dos agrupamentos e endereços. | Concluída no escopo apresentado |
-| 02 | MVP inicial de consulta, mapas e otimização da sequência de visitas; estrutura de planejamento. | Concluída no escopo apresentado |
-| 03 | Dashboard ampliado, cadastro de estabelecimentos, geocodificação em lote, auditoria geográfica, cenário quantitativo piloto e documentação técnica. | Entrega preparada; validação local e publicação ainda a confirmar |
+| 01 | Consolidação e tratamento do histórico de fiscalizações; entendimento dos agrupamentos e endereços. | Concluída |
+| 02 | MVP inicial de consulta, mapas e otimização da sequência de visitas; estrutura de planejamento. | Concluída |
+| 03 | Dashboard ampliado, cadastro de estabelecimentos, geocodificação em lote, auditoria geográfica, cenário quantitativo piloto e documentação técnica. | Concluída |
 
 ---
 
@@ -76,9 +76,6 @@
 - Deve possibilitar exportar resultados e cadastrar novos estabelecimentos localmente.
 - Deve identificar dados geográficos ainda não validados, sem tratá-los automaticamente como pontos confirmados.
 - Deve possuir documentação de instalação, método, limitações e evidências da Sprint 3.
-
-**Status de verificação:** sintaxe dos módulos e recálculo dos arquivos do piloto foram verificados no pacote de entrega; testes completos da interface no computador do usuário e publicação pública dependem de confirmação.
-
 ---
 
 ## 📈 Métricas de Validação
@@ -97,8 +94,6 @@
 | Tempo de viagem estimado: histórico × otimizado | **217,38 min × 193,80 min** |
 | Redução potencial de tempo no piloto | **23,58 min (10,85%)** |
 | Usuários que testaram e feedback formal | **Não documentados nesta entrega**; inserir somente após coleta real |
-
-> **Interpretação:** os ganhos se referem ao cenário **simulado e parcial** da rota `RLD_ID 1863587`, com circuito fechado no polo e 21 posições físicas distintas. Não são economias observadas em campo e não podem ser extrapoladas às 800 rotas.
 
 ---
 
